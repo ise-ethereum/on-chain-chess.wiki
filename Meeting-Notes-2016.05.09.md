@@ -1,5 +1,7 @@
 **Date:** Monday, May 9
 
+**Location:** TU Berlin
+
 **Participants:** Whole team (intermittently)
 
 ## Topics
