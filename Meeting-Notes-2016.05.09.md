@@ -22,6 +22,8 @@ In the meeting, we briefly discussed advantages and disadvantages of storing the
 
 The contract shouldn't (or really, can't) do anything "automatic", every action has to be called by a client. So, the clients (UI) should figure out what to ask the contract, e.g. `checkCheckmate()`, `checkDraw()`.
 
+Upon actions, the contract will emit events that clients can listen for (e.g. `GameStarted` or `MoveSucceeded`).
+
 The game, at least in the first incarnation, should follow the idea of decentralisation as close as possible. The game should even be playable (or at least, eventually declare a winner) if all participants and intermediaries fail.
 
 ### Scrum: story/task log
