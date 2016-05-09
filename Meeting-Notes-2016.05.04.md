@@ -18,9 +18,9 @@ Introduction to people and project
 ### Questions
 
 * Can we use Whisper?
-** Maybe. We shouldn't rely on it at first, but might be able to add it later.
+  * Maybe. We shouldn't rely on it at first, but might be able to add it later.
 * Can we use Mist to use the app?
-** Yes!
+  * Yes!
 
 ### Expectations
 
