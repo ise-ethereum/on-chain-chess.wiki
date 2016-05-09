@@ -1,6 +1,6 @@
-*Date:* Monday, May 9
+**Date:** Monday, May 9
 
-*Participants:* Whole team (intermittently)
+**Participants:** Whole team (intermittently)
 
 ## Topics
 
