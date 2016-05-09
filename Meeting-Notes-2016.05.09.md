@@ -2,6 +2,6 @@
 
 *Participants:* Whole team (intermittently)
 
-# Topics
+## Topics
 
-## foo
+### foo
