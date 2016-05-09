@@ -1,4 +1,4 @@
-**Date:** May 04
+**Date:** Wednesday, May 04
 
 **Location:** TU Berlin
 
