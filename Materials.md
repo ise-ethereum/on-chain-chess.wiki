@@ -6,6 +6,8 @@
 
 [Mental Poker](https://en.wikipedia.org/wiki/Mental_poker)
 
+[Privacy on the Blockchain](https://blog.ethereum.org/2016/01/15/privacy-on-the-blockchain/)
+
 [101 Tutorial for Ethereum](https://medium.com/@ConsenSys/a-101-noob-intro-to-programming-smart-contracts-on-ethereum-695d15c1dab4#.mck0geo3c)
 
 [3D Chess](http://creativejs.com/2012/12/3d-hartwig-chess/)
