@@ -14,4 +14,12 @@
 
 [Typing your contract Storage](https://dappsforbeginners.wordpress.com/tutorials/typing-and-your-contracts-storage/)
 
+[Javascript API](https://dappsforbeginners.wordpress.com/tutorials/javascript-api-1/)
+
 [Waffle.io](https://waffle.io/ise-ethereum/on-chain-chess)
+
+### Solidity
+
+[Offizielle Dokumentation von Ethereum](http://solidity.readthedocs.io/en/latest/index.html)
+
+[Tutorial für ein Banking Service](https://docs.erisindustries.com/tutorials/solidity/solidity-1/)
