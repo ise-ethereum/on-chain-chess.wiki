@@ -6,12 +6,13 @@ For test purposes, we create our own private network (blockchain).
 ## Get Started
 Install ```geth```, as described here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
+Now start ```geth``` with our network id and a fresh data directory:
 ```
 geth --datadir="<path to empty folder>" --networkid 3432 --ipcdisable console
 ```
-You can use different ports with: ```--port 30301 --rpcport 8101```
+To be able to run ```testrpc``` or the normal Ethereum Wallet without problems, you can use different ports with: ```--port 30301 --rpcport 8101```
 
-You can create an account in the console with
+You can create a new account in the console with:
 ```
 > personal.newAccount("<password>")
 ```
