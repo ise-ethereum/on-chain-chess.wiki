@@ -1,7 +1,4 @@
-# Ethereum Testnet
-
 For test purposes, we create our own private network (blockchain).
-
 
 ## Get Started
 Install ```geth```, as described here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
