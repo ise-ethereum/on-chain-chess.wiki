@@ -20,6 +20,8 @@ Then you want to add our server as peer:
 ```
 admin.addPeer("enode://2f7cd7abc4aa7229788a595ece34af1aeff9742274d07f0e960d73e3b4e43f0a5d7b550e88617352ed62539ebf1a80780c0ba296bb4ca2a669885e74aff8d463@176.9.247.205:30301")
 ```
+> Hint: While the peer on our server is running, your client will automatically reconnect.
+> If you are not reconnected, just use the command again.
 
 You can test the connection by typing in geth console:
 ```
