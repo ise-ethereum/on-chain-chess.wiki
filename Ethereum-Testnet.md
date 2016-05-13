@@ -1,6 +1,3 @@
-**Still in development**
-***
-
 # Ethereum Testnet
 
 For test purposes, we create our own private network (blockchain).
