@@ -10,11 +10,9 @@ For test purposes, we create our own private network (blockchain).
 Install ```geth```, as described here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
 ```
-geth --datadir="<path to empty folder>" --networkid 3432 console
+geth --datadir="<path to empty folder>" --networkid 3432 --ipcdisable console
 ```
 You can use different ports with: ```--port 30301 --rpcport 8101```
-
-a ```--ipcdisable```
 
 You can create an account in the console with
 ```
