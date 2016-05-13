@@ -16,7 +16,7 @@ You can create a new account in the console with:
 
 Then you want to add our server as peer:
 ```
-admin.addPeer("enode://2f7cd7abc4aa7229788a595ece34af1aeff9742274d07f0e960d73e3b4e43f0a5d7b550e88617352ed62539ebf1a80780c0ba296bb4ca2a669885e74aff8d463@176.9.247.205:30301")
+admin.addPeer("enode://201496ecb9395a60c5f4a0090c024dff97db31c5c00ac590866f64acf69960d7baac11e4ff09bf9f82fbed37aa000debebb39a11b868b82d6b39203e95e5d6bb@176.9.247.205:30301")
 ```
 > Hint: While the peer on our server is running, your client will automatically reconnect.
 > If you are not reconnected, just use the command again.  
@@ -34,7 +34,7 @@ true
 
 ## Peer
 ```
-enode://2f7cd7abc4aa7229788a595ece34af1aeff9742274d07f0e960d73e3b4e43f0a5d7b550e88617352ed62539ebf1a80780c0ba296bb4ca2a669885e74aff8d463@176.9.247.205:30301
+enode://201496ecb9395a60c5f4a0090c024dff97db31c5c00ac590866f64acf69960d7baac11e4ff09bf9f82fbed37aa000debebb39a11b868b82d6b39203e95e5d6bb@176.9.247.205:30301
 ```
 
 ## Sources:
