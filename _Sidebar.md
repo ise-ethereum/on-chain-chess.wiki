@@ -1,3 +1,3 @@
-## Guide
+### Guide
 
 - [Getting started](Getting started)
