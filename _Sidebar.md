@@ -1,7 +1,7 @@
 ### Guide
 
-- [Getting started](Getting started)
-- [Development environment](Development environment)
+- [Getting started](Getting-started)
+- [Development environment](Development-environment)
 - [Testnet setup](Ethereum-Testnet)
 
 ### Misc
