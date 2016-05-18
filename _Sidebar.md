@@ -1,9 +1,7 @@
 ### Guide
 
 - [Getting started](Getting started)
-
-### Ethereum internals
-
+- [Development environment](Development environment)
 - [Testnet setup](Ethereum-Testnet)
 
 ### Misc
