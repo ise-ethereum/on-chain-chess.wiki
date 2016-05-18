@@ -18,7 +18,10 @@ If you have experience with **[Webpack](https://webpack.github.io/)**, you shoul
 
 ## Ethereum network and debugging
 
-- testrpc
-- geth
-- Mix
-- Mist
+To test the contract and its API, you need to deploy it to an Ethereum network. The easiest way to do this is using **testrpc**, a lightweight local test implementation of Ethereum. It offers the same RPC interface the real Ethereum nodes offer, but is much faster and easier to setup because it's not really mining on a shared network.
+
+If you want to connect to an existing network or run a real one on your own, **geth** is the command line tool of choice. [How to setup a local test node](Ethereum-Testnet)
+
+For debugging Solidity code and having a look on the blockchain, **Mix** can be a useful tool, but it's a bit convoluted at the moment.
+
+Finally, to test the end result you can use **Mist**, as this will hopefully some day be what your users will access your app with. Mist is under heavy development and not yet ready to use, sadly.
