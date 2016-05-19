@@ -9,4 +9,4 @@ The parameters are the starting position, the end position and the player color 
 
 3.This already would make the make_move() figure complete. In order to save computational time, it is also calculated if the opposing party is in check and how often it is in check. This is done by the private method _test_check().
 
-[[pseudo diagram showing the make_move() flow]](/images/move.png)
+![pseudo diagram showing the make_move() flow](/images/move.png)
