@@ -26,4 +26,41 @@ A | B | C | D | E | F | G | H | | | | | | | | |
 | 112 | 113 | 114 | 115 | 116 | 117 | 118 | 119 | 120 | 121 | 122 | 123 | 124 | 125 | 126 | 127 |
 
 For representing the board, only the first board is needed. The second board helps for easier computation of the figure movement and positions.
+Moving from a Position inside of the board can easily be done by calculating the new index 
+
+       | LEFT | _   | RIGHT |
+---    | ---  | --- | ---   |
+|UP    | -17  | -16 |-15    |
+| _    | -1   | 0   | 1     |
+| DOWN | 15   | 16  | 17    |
+
+- Having this kind of board presentation allows us to easily see if a position(index) is inside the board -> 0x88 & index.
+- The move patterns of a figure are now symmetric inside the board, meaning that a switch of the direction sign let us move in the opposite direction
+
+# Figure representation
+The figures inside the board will be represented by the following table
+
+ B_K | B_Q | B_R | B_B | B_K | B_P | empty | W_P | W_K | W_B | W_R | W_Q | W_K | 
+  ---|  ---|  ---|  ---|  ---|  ---|    ---|  ---|  ---|  ---|  ---|  ---|  ---|
+   -6|   -5|   -4|   -3|   -2|   -1|      0|    1|    2|    3|    4|    5|    6|
+
+The color of the Player is encoded accordingly
+
+Black| White | 
+  ---|    ---|
+-1 | 1| 
+
+
+Representing the board in this fashion allows us to easily see if
+- what relationship two figure have to each other by multiplying them. This results in an easy query for detecting an enemy if(!figure_1*figure_2) -> if(is_enemy) 
+
+figure_1/ figure_2  | Black | White | empty |
+                 ---|    ---|    ---|    ---|
+               Black|     0>|     <0|      0|
+               White|     <0|     >0|      0|
+               empty|      0|      0|      0 
+
+- Taking the absolute value of the figure value allows us to calculate possible move direction independent of color. The only exception is the Pawn, where we need to switch the sign of the direction, based on the color
+
+
 
