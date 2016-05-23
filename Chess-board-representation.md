@@ -40,7 +40,7 @@ Moving from a Position inside of the board can easily be done by calculating the
 # Figure representation
 The figures inside the board will be represented by the following table
 
- B_K | B_Q | B_R | B_B | B_K | B_P | empty | W_P | W_K | W_B | W_R | W_Q | W_K | 
+ B_K | B_Q | B_R | B_B | B_N | B_P | empty | W_P | W_N | W_B | W_R | W_Q | W_K | 
   ---|  ---|  ---|  ---|  ---|  ---|    ---|  ---|  ---|  ---|  ---|  ---|  ---|
    -6|   -5|   -4|   -3|   -2|   -1|      0|    1|    2|    3|    4|    5|    6|
 
