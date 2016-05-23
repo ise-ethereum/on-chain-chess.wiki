@@ -4,7 +4,7 @@ This page serves as a little introduction into some general topics you should ma
 
 We will really get started developing in the [next section](Development environment).
 
-WIP:
+These are some topics you should familiarize yourself with:
 
 - Peer to peer
 - Blockchain
@@ -12,4 +12,5 @@ WIP:
 - Public key crypto
 - Hashing
 - EVM
-- 
+
+[Article about Core technologies](https://dappsforbeginners.wordpress.com/tutorials/introduction-to-development-on-ethereum/)
