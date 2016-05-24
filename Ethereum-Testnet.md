@@ -1,45 +1,35 @@
-**Work in progress**
-***
-
-
-For test purposes, we create our own private network (blockchain).
+For test purposes, we use the ethereum [testnet](https://github.com/ethereum/wiki/wiki/Morden) (Morden).
 
 ## Get Started
 Install ```geth```, as described here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
-Now start ```geth``` with our network id and a fresh data directory:
+Now start ```geth``` for the first time as follows:
 ```
-geth --datadir="<path to empty folder>" --networkid 3432 --ipcdisable console
+geth --testnet --fast console
 ```
-To be able to run ```testrpc``` or the normal Ethereum Wallet without problems, you can use different ports with: ```--port 30301 --rpcport 8101```
+> To be able to run ```testrpc``` or the normal Ethereum Wallet without problems, you can use different ports with: ```--port 30301 --rpcport 8101```
 
 You can create a new account in the console with:
 ```
 > personal.newAccount("<password>")
 ```
 
-Then you want to add our server as peer:
+To close the ```geth``` client, just use
 ```
-admin.addPeer("enode://201496ecb9395a60c5f4a0090c024dff97db31c5c00ac590866f64acf69960d7baac11e4ff09bf9f82fbed37aa000debebb39a11b868b82d6b39203e95e5d6bb@176.9.247.205:30301")
-```
-> Hint: While the peer on our server is running, your client will automatically reconnect.
-> If you are not reconnected, just use the command again.  
-> You can also try [this](https://souptacular.gitbooks.io/ethereum-tutorials-and-tips-by-hudson/content/private-chain.html#set-up-static-nodes) (not tested yet).
-
-You can test the connection by typing in geth console:
-```
-> net.listening
-true
-> net.peerCount 
-1
-> admin.peers
-...
+> exit
 ```
 
-## Peer
-```
-enode://201496ecb9395a60c5f4a0090c024dff97db31c5c00ac590866f64acf69960d7baac11e4ff09bf9f82fbed37aa000debebb39a11b868b82d6b39203e95e5d6bb@176.9.247.205:30301
-```
+**Important:** The ```--fast``` parameter only works on the first execution with the testnet.
+If you close ```geth``` before synchronizing and restart it later on, it will take much longer.  
+**But (tipp):** If you delete your local ```chaindata``` folder from the testnet, the ```--fast``` option will work, because you deleted all downloaded blocks.
 
-## Sources:
-* https://github.com/ethereum/go-ethereum/wiki/Setting-up-private-network-or-local-cluster
+## Links
+- http://master.ise.filesmania.de (not up yet)
+- http://develop.ise.filesmania.de
+
+# (not finished yet)
+## Usage 
+If you want to use the code deployed to our websites, you need to run the ```geth``` testnet:
+```
+geth --testnet
+```
