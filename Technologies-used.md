@@ -4,6 +4,7 @@
   - Build tool
   - Solidity compiler
   - Web3 provider / automatic contract deployment
+- Testing: [Mocha](https://mochajs.org/) & [Chai](http://chaijs.com/)
 
 ## Frontend
 
