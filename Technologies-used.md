@@ -1,5 +1,7 @@
 ## Project structure
 
+For How-To, see [Readme](https://github.com/ise-ethereum/on-chain-chess/blob/develop/README.md)
+
 - [Webpack](https://github.com/uzyn/ethereum-webpack-example-dapp)
   - Build tool
   - Solidity compiler
