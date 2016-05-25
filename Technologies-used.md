@@ -18,7 +18,7 @@ For How-To, see [Readme](https://github.com/ise-ethereum/on-chain-chess/blob/dev
 
 ## Contract development
 
-- Solidity
+- Solidity ([documentation](http://solidity.readthedocs.io)
 
 ## CI
 
