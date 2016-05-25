@@ -17,6 +17,7 @@
 ### This project
 
 - [Roadmap](Roadmap)
+- [Technologies used](Technologies-used)
 - [Server](Server)
 - [Jenkins](Jenkins)
 - [Definition of Done](Definition-of-Done)
