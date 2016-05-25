@@ -8,7 +8,10 @@
 ## Frontend
 
 - Javascript (ES6)
+  - [Style guide](https://github.com/airbnb/javascript)
+  - Angular.js
 - Less
+  - [Ðapp styles](https://github.com/ethereum/dapp-styles)
 
 ## Contract development
 
