@@ -21,6 +21,6 @@ For How-To, see [Readme](https://github.com/ise-ethereum/on-chain-chess/blob/dev
 - Solidity
   - [Documentation](http://solidity.readthedocs.io)
 
-## CI
+## Continuous integration
 
 - [Jenkins](Jenkins)
