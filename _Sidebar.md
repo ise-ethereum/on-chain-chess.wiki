@@ -13,3 +13,10 @@
 - [Chess rules](Chess-rules)
 - [Chess solidity methods](Chess-solidity-methods)
 - [Chess board representation](Chess-board-representation)
+
+### This project
+
+- [Roadmap](Roadmap)
+- [Server](Server)
+- [Jenkins](Jenkins)
+- [Definition of Done](Definition-of-Done)
