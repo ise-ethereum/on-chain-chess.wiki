@@ -9,9 +9,10 @@
 
 * P1 send their move via P2P to P2
 * It is now P2's turn
-* P1 never gets a response form P2 (no matter why)
-* P1, after move timeout, sends RequestTimeout() with their signed last move
-  * Creates TimeoutRequestedEvent (notifies P2)
-* P1, after one more timeout, sends RequestTimeoutWin()
+* P1 never gets a response from P2 (no matter why)
+* P1, after move timeout, sends `RequestTimeout()` with their signed last move
+  * Contract updates game state and sets `timeoutRequested` flag.
+  * Creates `TimeoutRequestedEvent` (notifies P2)
+* P1, after one more timeout, sends `RequestTimeoutWin()`
   * If P2 didn't react in the meantime, P1 has won.
 * alternatively, P2 can react now and send their last move to prove that P2 did not timeout
