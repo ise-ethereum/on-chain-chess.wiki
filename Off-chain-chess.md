@@ -2,7 +2,8 @@
 
 - Moves are normally transmitted via P2P and not to the blockchain
 - Player timeout: One player has to be able to prove that they did send a move but the other player didn't answer in time.
-- Chess mate: The winner has to independently be able to prove to the contract that they one
+- Chess mate: The winner has to independently be able to prove to the contract that they won
+- Draw: In case of draw, one player has to independently be able to probe to the contract that the game should end in a draw
 
 ## Idea
 
