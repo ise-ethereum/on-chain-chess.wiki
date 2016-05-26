@@ -1,33 +1,35 @@
-###Chess library found for 
+###Chessboard representation library:
 
-###Chessboard representation:
+- angular-chessboard.js: https://github.com/theborakompanioni/angular-chessboard
+ - [ ] documentation 
+ - [x] examples
+ - [ ] easy to modify
+ - [ ] responsive 
 
-angular-chessboard.js: https://github.com/theborakompanioni/angular-chessboard
-+ directives for angularjs
-- no documentation
+- chessboard.js: https://github.com/caustique/chessboard-js
+ - [ ] documentation 
+ - [x] examples
+ - [x] easy to modify
+ - [x] responsive 
 
-chessboard.js: https://github.com/caustique/chessboard-js
-+ responsive
-+ understandable examples
-+ semi-good documentation
-+ easy to modify
+- chessboard3.js: http://jtiscione.github.io/chessboard3js/docs.html
+ - [x] documentation 
+ - [x] examples
+ - [ ] easy to modify
+ - [x] responsive 
 
-chessboard3.js: http://jtiscione.github.io/chessboard3js/docs.html
-+ responsive
-+ documentation
-- difficult to handle
+- chessboard.0.3.0.js: http://chessboardjs.com/
 
-chessboard.0.3.0.js: http://chessboardjs.com/
-+ documentation 
-+ understandable examples
-+ easy to modify
-- not responsive 
+ - [x] documentation 
+ - [x] examples
+ - [x] easy to modify
+ - [ ] responsive 
 
-###Chess rules:
+###Chess rules library:
 
-chess.js: https://github.com/jhlywa/chess.js/blob/master/README.md
-+ good documentation 
-+ compatible with chessboard library
+- chess.js: https://github.com/jhlywa/chess.js/blob/master/README.md
+ - [x] documentation 
+ - [x] examples
 
 ###We use chessboard.js and chess.js for our chessboard representation.
 
