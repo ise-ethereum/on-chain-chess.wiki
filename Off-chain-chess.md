@@ -5,7 +5,11 @@
 - Chess mate: The winner has to independently be able to prove to the contract that they won
 - Draw: In case of draw, one player has to independently be able to probe to the contract that the game should end in a draw
 
-## Idea
+## Generally
+
+* All moves are signed: gameId, move no, last game state, new move
+
+## Idea for timeouts
 
 * P1 send their move via P2P to P2
 * It is now P2's turn
