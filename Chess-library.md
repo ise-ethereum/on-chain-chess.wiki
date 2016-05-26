@@ -31,5 +31,5 @@
  - [x] documentation 
  - [x] examples
 
-###We use chessboard.js and chess.js for our chessboard representation.
+We use chessboard.js and chess.js in our project.
 
