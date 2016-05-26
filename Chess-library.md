@@ -1,6 +1,6 @@
-#Chess library found for 
+Chess library found for 
 
-##Chessboard representation:
+Chessboard representation:
 
 ###angular-chessboard.js: https://github.com/theborakompanioni/angular-chessboard
 + directives for angularjs
@@ -23,11 +23,11 @@
 + easy to modify
 - not responsive 
 
-##Chess rules:
+Chess rules:
 
 ###chess.js: https://github.com/jhlywa/chess.js/blob/master/README.md
 + good documentation 
 + compatible with chessboard library
 
-##We use chessboard.js and chess.js for our chessboard representation.
+We use chessboard.js and chess.js for our chessboard representation.
 
