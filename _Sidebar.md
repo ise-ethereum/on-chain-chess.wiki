@@ -13,7 +13,7 @@
 - [Chess rules](Chess-rules)
 - [Chess solidity methods](Chess-solidity-methods)
 - [Chess board representation](Chess-board-representation)
-- [Chess library]
+- [Chess library](Chess-library)
 
 ### This project
 
