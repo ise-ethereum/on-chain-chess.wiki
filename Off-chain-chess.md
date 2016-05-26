@@ -2,13 +2,15 @@
 
 - Moves are normally transmitted via P2P and not to the blockchain
 - Player timeout: One player has to be able to prove that they did send a move but the other player didn't answer in time.
+- Chess mate: The winner has to independently be able to prove to the contract that they one
 
 ## Idea
 
 * P1 send their move via P2P to P2
-* It is P2's turn
-* P1, after move timeout, sends RequestTimeout(myLastMove)
+* It is now P2's turn
+* P1 never gets a response form P2 (no matter why)
+* P1, after move timeout, sends RequestTimeout() with their signed last move
   * Creates TimeoutRequestedEvent (notifies P2)
-* P1, after another timeout, sends RequestTimeoutWin()
+* P1, after one more timeout, sends RequestTimeoutWin()
   * If P2 didn't react in the meantime, P1 has won.
-* alternatively, P2 reacts and sends their last move to prove that P2 did not timeout
+* alternatively, P2 can react now and send their last move to prove that P2 did not timeout
