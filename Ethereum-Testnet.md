@@ -33,7 +33,7 @@ We use [nohup](https://wiki.ubuntuusers.de/nohup/) to run `geth` in the backgrou
 nohup geth --testnet --unlock 0 --password ~/testnetAccountPasswort --rpc --autodag
 ```
 
-*Important:* `geth` needs to run on the default port. Otherwise Mist is not able to connect to the blockchain.
+**Important:** `geth` needs to run on the default port. Otherwise Mist is not able to connect to the blockchain.
 
 
 ## Links
