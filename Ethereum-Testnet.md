@@ -1,6 +1,10 @@
 For test purposes, we use the ethereum [testnet](https://github.com/ethereum/wiki/wiki/Morden) (Morden).
 
-## Get Started
+## Client Usage
+Use [Mist](https://github.com/ethereum/mist) with the testnet and visit http://master.ise.filesmania.de or http://develop.ise.filesmania.de
+
+## Server
+### Get Started
 Install ```geth```, as described here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
 Now start ```geth``` for the first time as follows:
@@ -23,9 +27,14 @@ To close the ```geth``` client, just use
 If you close ```geth``` before synchronizing and restart it later on, it will take much longer.  
 **But (tipp):** If you delete your local ```chaindata``` folder from the testnet, the ```--fast``` option will work, because you deleted all downloaded blocks.
 
+### Run permanently for Jenkins
+We use [nohup](https://wiki.ubuntuusers.de/nohup/) to run `geth` in the background.
+```
+nohup geth --testnet --unlock 0 --password ~/testnetAccountPasswort --rpc --autodag
+```
 
-## Usage
-Use [Mist](https://github.com/ethereum/mist) with the testnet and visit http://master.ise.filesmania.de or http://develop.ise.filesmania.de
+*Important:* `geth` needs to run on the default port. Otherwise Mist is not able to connect to the blockchain.
+
 
 ## Links
 - http://master.ise.filesmania.de (not up yet)
