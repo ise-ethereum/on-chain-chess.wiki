@@ -23,15 +23,13 @@ To close the ```geth``` client, just use
 If you close ```geth``` before synchronizing and restart it later on, it will take much longer.  
 **But (tipp):** If you delete your local ```chaindata``` folder from the testnet, the ```--fast``` option will work, because you deleted all downloaded blocks.
 
+
+## Usage
+Just use [Mist](https://github.com/ethereum/mist) and visit http://master.ise.filesmania.de or http://develop.ise.filesmania.de
+
 ## Links
 - http://master.ise.filesmania.de (not up yet)
 - http://develop.ise.filesmania.de
 - [The servers account](http://testnet.etherscan.io/address/0x78ab9626dff0dbd0b4a14eddad8f24d53c801a8a)
 - [Add ether to an account in the testnet](http://faucet.ma.cx:3000)
 
-# (not finished yet)
-## Usage 
-If you want to use the code deployed to our websites, you need to run the ```geth``` testnet:
-```
-geth --testnet
-```
