@@ -25,7 +25,7 @@ If you close ```geth``` before synchronizing and restart it later on, it will ta
 
 
 ## Usage
-Just use [Mist](https://github.com/ethereum/mist) and visit http://master.ise.filesmania.de or http://develop.ise.filesmania.de
+Use [Mist](https://github.com/ethereum/mist) with the testnet and visit http://master.ise.filesmania.de or http://develop.ise.filesmania.de
 
 ## Links
 - http://master.ise.filesmania.de (not up yet)
