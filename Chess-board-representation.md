@@ -62,5 +62,7 @@ figure_1/ figure_2  | Black | White | empty |
 
 - Taking the absolute value of the figure value allows us to calculate possible move direction independent of color. The only exception is the Pawn, where we need to switch the sign of the direction, based on the color
 
+# Forsyth-Edwards Notation (FEN)
 
+There is a good explanation about it at [FEN - mediocrechess](http://mediocrechess.blogspot.de/2006/12/guide-fen-notation.html).
 
