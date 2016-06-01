@@ -49,5 +49,7 @@
  - some code examples
  - many sites are using it
 
+
+### Recomendation:
 All chessboard libraries are integrable with chess.js and provide similar functions for the chessboard representation. So we will use chessboard.js library for our project, because of its mobile-first design.
 We will also use chess.js for the chess move validation.  
