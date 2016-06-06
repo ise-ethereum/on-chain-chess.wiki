@@ -3,6 +3,7 @@
 - [Getting started](Getting-started)
 - [Development environment](Development-environment)
 - [Testnet setup](Ethereum-Testnet)
+- [Deployment](Deployment)
 
 ### Misc
 
