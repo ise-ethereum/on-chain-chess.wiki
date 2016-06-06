@@ -1,1 +1,1 @@
-Welcome to the on-chain-chess wiki!
+Welcome to our wiki, which contains an under construction version of our How To guide as well as project documentation.
