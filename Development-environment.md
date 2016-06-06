@@ -3,7 +3,7 @@ To make a distributed app (dApp), you will usually need:
 - One or more contracts (written in Solidity)
 - A client that talks to your contract
 
-It is recommended to develop dApp clients using common web development languages: HTML, Javascript, CSS. The two biggest advantages of this are:
+It is recommended to develop dApp clients using common web development languages: HTML, Javascript, CSS. The biggest advantages of this are:
 
 - Many people already know how to make web applications and can leverage their existing knowledge
 - Apps can in the future easily run in Mist, a browser for Ethereum dApps
