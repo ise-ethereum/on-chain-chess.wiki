@@ -10,7 +10,7 @@ It is recommended to develop dApp clients using common web development languages
 
 ## Toolchain
 
-There's a bunch of useful tools to get started developing dApps. The choice depends to some extent on your prior experience developing web applications.
+There's a bunch of useful tools to get started developing dApps. The choice depends to some extent on your prior experience developing web applications. The good news is that all of this is just tooling and not really mandating a certain architecture, so if you want to you can do everything as you wish. It is however, especially in the beginning, a good idea to use some sort of tool to get the boilerplate right and have a solid base to experiment with.
 
 **[Truffle](https://github.com/ConsenSys/truffle)** is a command line tool setting up a project and simplifying a lot of common tasks. The list of features is already long and the tool is actively developed. Especially if you don't have much experience setting up web projects, this is a great choice. The team already made some good decisions for you, so you can get started right away.
 
