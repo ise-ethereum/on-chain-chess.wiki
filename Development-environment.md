@@ -7,6 +7,7 @@ It is recommended to develop dApp clients using common web development languages
 
 - Many people already know how to make web applications and can leverage their existing knowledge
 - Apps can in the future easily run in Mist, a browser for Ethereum dApps
+- It's very easy to deploy the code since everything is just static assets
 
 ## Toolchain
 
