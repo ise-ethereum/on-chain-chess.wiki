@@ -8,7 +8,7 @@
 ## Generally
 
 * All moves are signed: gameId, move no, last game state (signed by last player or from contract), new move
-* This way you can always prove that you accepted the last move
+* This way you/your opponent can always prove that the last move was accepted
 
 ## Idea for timeouts
 
