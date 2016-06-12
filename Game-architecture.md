@@ -28,3 +28,7 @@ All transactions create events if they pass successfully.
 Game rule libraries have to implement the `GameRule` interface.
 
 A game library is where a game's state representation is stored and given meaning to. A player's turn is validated here and possibly rejected.
+
+## Advantages
+
+- When a turn is invalid, the contract can simply `throw` and thus reset all changes made during this transaction. This can make some games easier to implement as there is no `rollback` necessary.
