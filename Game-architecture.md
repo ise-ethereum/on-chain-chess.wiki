@@ -10,10 +10,12 @@ The game itself is abstracted into two parts: __current state__ and __turn__ (or
 
 The actual verification and state representation is handled by a __game library__ which the main contract calls. That way, the main Game contract can be reused to handle all sorts of games.
 
+All transactions create events if they pass successfully.
+
 ```
-- initGame()
-- joinGame()
-- turn()
+- initGame()    ->    GameInitialized({gameId: ..., player1Address: ... })
+- joinGame()    ->    GameJoined({gameId: ..., player2Address: ... })
+- turn()        ->    Turn({gameId: ..., ...})
 - getWinner()
 ...
 ```
