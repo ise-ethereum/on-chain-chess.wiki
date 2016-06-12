@@ -6,6 +6,7 @@
 - [Deployment](Deployment)
 
 ### Games on the Blockchain
+- [Game architecture](Game-architecture)
 
 ### Chess
 
