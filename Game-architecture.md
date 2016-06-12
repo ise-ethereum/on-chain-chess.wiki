@@ -1,3 +1,15 @@
 In this article, we are going to present a usable abstraction of games on the Ethereum blockchain.
 
 For this purpose, we consider __two-player, turn-based__ games.
+
+## Main contract: `Game`
+
+The main contract that players interact with allows to create and join games, keeps track of state and handles winning/losing.
+
+The game itself is abstracted into two parts: __current state__ and __turn__ (or move). A turn is a transaction one player sends to the contract, it is verified against the current state, which is updated if verification succesful.
+
+The actual verification and state representation is handled by a __game library__ which the main contract calls. That way, the main Game contract can be reused to handle all sorts of games.
+
+## Game rules and state: `Chess implements GameRules`
+
+In a library that can be compiled and deployed separately, a game's state representation is stored and given meaning to. A player's turn is validated here and possible rejected.
