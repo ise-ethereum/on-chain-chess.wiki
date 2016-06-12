@@ -23,6 +23,8 @@ All transactions create events if they pass successfully.
 ...
 ```
 
-## Game rules and state: `Chess implements GameRules`
+## Game rules and state: `Chess`
 
-In a library that can be compiled and deployed separately, a game's state representation is stored and given meaning to. A player's turn is validated here and possible rejected.
+Game rule libraries have to implement the `GameRule` interface.
+
+A game library is where a game's state representation is stored and given meaning to. A player's turn is validated here and possibly rejected.
