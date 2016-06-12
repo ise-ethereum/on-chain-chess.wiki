@@ -16,6 +16,9 @@ All transactions create events if they pass successfully.
 - initGame()    ->    GameInitialized({gameId: ..., player1Address: ... })
 - joinGame()    ->    GameJoined({gameId: ..., player2Address: ... })
 - turn()        ->    Turn({gameId: ..., ...})
+- win()         ->    GameEnded({gameId: ..., winner: winnerAddress})
+- surrender()   ->    GameEnded({gameId: ..., winner: winnerAddress})
+- draw()        ->    GameEnded({gameId: ..., winner: 0})
 - getWinner()
 ...
 ```
