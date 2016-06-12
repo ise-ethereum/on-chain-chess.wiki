@@ -1,13 +1,11 @@
-### Guide
+### Guide to Ethereum Development
 
 - [Getting started](Getting-started)
 - [Development environment](Development-environment)
 - [Testnet setup](Ethereum-Testnet)
 - [Deployment](Deployment)
 
-### Misc
-
-- [Useful material](Useful-material)
+### Games on the Blockchain
 
 ### Chess
 
@@ -15,6 +13,10 @@
 - [Chess solidity methods](Chess-solidity-methods)
 - [Chess board representation](Chess-board-representation)
 - [Chess library](Chess-library)
+
+### Misc
+
+- [Useful material](Useful-material)
 
 ### This project
 
