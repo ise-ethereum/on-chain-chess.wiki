@@ -10,6 +10,14 @@ The game itself is abstracted into two parts: __current state__ and __turn__ (or
 
 The actual verification and state representation is handled by a __game library__ which the main contract calls. That way, the main Game contract can be reused to handle all sorts of games.
 
+```
+- initGame()
+- joinGame()
+- turn()
+- getWinner()
+...
+```
+
 ## Game rules and state: `Chess implements GameRules`
 
 In a library that can be compiled and deployed separately, a game's state representation is stored and given meaning to. A player's turn is validated here and possible rejected.
