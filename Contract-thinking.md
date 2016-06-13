@@ -2,6 +2,7 @@ This article aims to give some ideas for thoughts about how you can design your 
 
 ## Logic
 
+- The contract's programming language, Solidity, is turing complete, but you a contract's design can still differ significantly from anything you programmed before.
 - The contract does nothing automatically. It only reacts to transactions from the outside.
 - Every transaction has a verified sender.
 - The contract must ensure that every participant can exercise their rights independently of others.
