@@ -8,6 +8,7 @@ These are some topics you should familiarize yourself with:
 - Public key crypto
 - Hashing
 - EVM
+- Smart contracts
 
 [Article about Core technologies](https://dappsforbeginners.wordpress.com/tutorials/introduction-to-development-on-ethereum/)
 
