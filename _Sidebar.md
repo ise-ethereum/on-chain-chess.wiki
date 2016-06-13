@@ -1,6 +1,7 @@
 ### Guide to Ethereum Development
 
 - [Getting started](Getting-started)
+- [Core concepts](Core-concepts)
 - [Development environment](Development-environment)
 - [Testnet setup](Ethereum-Testnet)
 - [Deployment](Deployment)
