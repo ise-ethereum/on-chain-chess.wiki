@@ -4,6 +4,7 @@
 - [Development environment](Development-environment)
 - [Testnet setup](Ethereum-Testnet)
 - [Deployment](Deployment)
+- [Contract thinking](Contract-thinking)
 
 ### Games on the Blockchain
 - [Game architecture](Game-architecture)
