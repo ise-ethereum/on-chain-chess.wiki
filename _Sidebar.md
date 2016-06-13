@@ -3,9 +3,9 @@
 - [Getting started](Getting-started)
 - [Core concepts](Core-concepts)
 - [Development environment](Development-environment)
+- [Contract thinking](Contract-thinking)
 - [Testnet setup](Ethereum-Testnet)
 - [Deployment](Deployment)
-- [Contract thinking](Contract-thinking)
 
 ### Games on the Blockchain
 - [Game architecture](Game-architecture)
