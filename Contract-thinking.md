@@ -3,7 +3,9 @@ This article aims to give some ideas for thoughts about how you can design your 
 ## Logic
 
 - The contract does nothing automatically. It only reacts to transactions from the outside.
-- Every transaction has a verified sender
+- Every transaction has a verified sender.
+- The contract must ensure that every participant can exercise their rights independently of others.
+  - For example in a game, the winner has to be able to prove and claim a win without participation of the loser (who has no incentive to participate anymore).
 
 ## Security
 
