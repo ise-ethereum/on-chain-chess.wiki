@@ -15,7 +15,7 @@
 * P1 send their move via P2P to P2
 * It is now P2's turn
 * P1 never gets a response from P2 (no matter why)
-* P1, after move timeout, sends `RequestTimeout()` with their signed last move
+* P1, after move timeout, sends `moveFromState()` with their signed last move
   * Contract updates game state and sets `timeoutRequested` flag.
   * Creates `TimeoutRequestedEvent` (notifies P2)
 * P1, after one more timeout, sends `RequestTimeoutWin()`
@@ -23,8 +23,8 @@
 * alternatively, P2 can react now and send their last move to prove that P2 did not timeout
 
 ### faster timeouts
-If P1 does not get an ACK from P2 within 10 seconds, P1 sends `RequestTimeout()` to the contract.
-If P2 does not react within the timeout period (starting from `TimeoutRequestedEvent`), P1 can trigger `RequestTimeoutWin()`.
+If P1 does not get an ACK from P2 within 10 seconds, P1 sends `moveFromState` to the contract.
+If P2 does not react within the timeout period (starting from `TimeoutRequestedEvent`), P1 can trigger `claimTimeoutWin()`.
 
 ## Idea for game with a max time
 * P1 send theis `move + current_time_P1` to P2
