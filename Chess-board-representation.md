@@ -69,16 +69,16 @@ There is a good explanation about it at [FEN - mediocrechess](http://mediocreche
 # Flags
 
 The following flags are stored in the shadow field of the board (the right side). They can be found at these indices: 
-MOVE_COUNT = 8 and 9
-WHITE_KING_POS = 123
-BLACK_KING_POS = 11
-CURRENT_PLAYER = 56
-WHITE_LEFT_CASTLING = 78
-WHITE_RIGHT_CASTLING = 79
-BLACK_LEFT_CASTLING = 62
-BLACK_RIGHT_CASTLING = 63
-BLACK_EN_PASSANT = 61
-WHITE_EN_PASSANT = 77
-BLACK_CHECK_FLAG = 60
-WHITE_CHECK_FLAG = 76
+* MOVE_COUNT = 8 and 9
+* WHITE_KING_POS = 123
+* BLACK_KING_POS = 11
+* CURRENT_PLAYER = 56
+* WHITE_LEFT_CASTLING = 78
+* WHITE_RIGHT_CASTLING = 79
+* BLACK_LEFT_CASTLING = 62
+* BLACK_RIGHT_CASTLING = 63
+* BLACK_EN_PASSANT = 61
+* WHITE_EN_PASSANT = 77
+* BLACK_CHECK_FLAG = 60
+* WHITE_CHECK_FLAG = 76
 
