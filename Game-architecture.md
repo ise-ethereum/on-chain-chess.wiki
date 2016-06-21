@@ -32,8 +32,6 @@ All transactions create events if they pass successfully.
 
 ## Game rules and state: `ChessLogic`
 
-Game rule libraries have to implement the `GameRule` interface.
-
 This library will know how to store the game's state and verify state changes (turns).
 
 A game library is where a game's state representation is stored and given meaning to. A player's turn is validated here and possibly rejected.
@@ -54,9 +52,11 @@ A game library is where a game's state representation is stored and given meanin
        
        function turn(...) {
            ChessLogic.move( ... );
+           super.turn();
        }
        function claimWin(...) {
            ChessLogic.claimWin( ... );
+           super.claimWin();
        }
        ...
     }
