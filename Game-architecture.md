@@ -13,12 +13,19 @@ The actual verification and state representation is handled by a __game library_
 All transactions create events if they pass successfully.
 
 ```
-- initGame()    ->    GameInitialized({gameId: ..., player1Address: ... })
-- joinGame()    ->    GameJoined({gameId: ..., player2Address: ... })
-- turn()        ->    Turn({gameId: ..., turnParams ...})
-- win()         ->    GameEnded({gameId: ..., winner: winnerAddress})
-- surrender()   ->    GameEnded({gameId: ..., winner: winnerAddress})
-- draw()        ->    GameEnded({gameId: ..., winner: 0})
+- initGame()   initialize a game, be player 1
+  ->    GameInitialized({gameId: ..., player1Address: ... })
+- joinGame()   join an initialized game as player 2
+  ->    GameJoined({gameId: ..., player2Address: ... })
+- turn()       make a turn in the game, validated by the game logic
+  ->    Turn({gameId: ..., turnParams ...})
+- claimWin()   claim that the game is won and should end with a winner
+  ->    GameEnded({gameId: ..., winner: winnerAddress})
+- claimDraw()  claim that the game is drawn and should be ended without a winner
+  ->    GameEnded({gameId: ..., winner: 0})
+- surrender()  unilateral declaration of losing the game
+  ->    GameEnded({gameId: ..., winner: winnerAddress})
+- withdraw()   if sender is allowed to (winner or game not started), withdraw the pot's Ether balance    
 - getWinner()
 ...
 ```
