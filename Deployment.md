@@ -1,4 +1,5 @@
-Once your dApp is running, how do you get it out there? Depending on your choice of tooling, you will get some help with this, but let's look at the basics.
+__Once your dApp is running, how do you get it out there?__  
+Depending on your choice of tooling, you will get some help with this, but let's look at the basics.
 
 ## Contract deployment
 
