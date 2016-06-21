@@ -55,7 +55,7 @@ A game library is where a game's state representation is stored and given meanin
            super.turn();
        }
        function claimWin(...) {
-           ChessLogic.claimWin( ... );
+           ChessLogic.validateChessmate( ... );
            super.claimWin();
        }
        ...
