@@ -2,7 +2,7 @@ In this article, we are going to present a usable abstraction of games on the Et
 
 For this purpose, we consider __two-player, turn-based__ games.
 
-## Main contract: `is Game`
+## Main contract: `Chess is Game`
 
 The main contract that players interact with allows to create and join games, keeps track of state and handles winning/losing.
 
@@ -23,9 +23,11 @@ All transactions create events if they pass successfully.
 ...
 ```
 
-## Game rules and state: `Chess`
+## Game rules and state: `ChessLogic`
 
 Game rule libraries have to implement the `GameRule` interface.
+
+This library will know how to store the game's state and verify state changes (turns).
 
 A game library is where a game's state representation is stored and given meaning to. A player's turn is validated here and possibly rejected.
 
