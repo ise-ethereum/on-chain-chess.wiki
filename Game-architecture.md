@@ -50,11 +50,11 @@ A game library is where a game's state representation is stored and given meanin
        }
        mapping (bytes32 => Game) public games;
        
-       function turn(...) {
-           ChessLogic.move( ... );
+       function turn(bytes32 gameId, uint[] turnParams) {
+           ChessLogic.move(turnParams);
            super.turn();
        }
-       function claimWin(...) {
+       function claimWin(bytes32 gameId, address winningPlayer) {
            ChessLogic.validateChessmate( ... );
            super.claimWin();
        }
