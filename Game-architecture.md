@@ -2,6 +2,12 @@ In this article, we are going to present a usable abstraction of games on the Et
 
 For this purpose, we consider __two-player, turn-based__ games.
 
+## Contract hierarchy
+
+    Game  >  TurnBasedGame  >  Chess
+                                 |
+              GameLogic  >  ChessLogic
+
 ## Main contract: `Game`
 
 The main contract that players interact with allows to create and join games, keeps track of state and handles winning/losing.
