@@ -46,7 +46,7 @@ A game library is where a game's state representation is stored and given meanin
             string player2Alias;
             address nextPlayer;
             address winner;
-            GameLogic.Data state;
+            ChessLogic.State state;
        }
        mapping (bytes32 => Game) public games;
        
