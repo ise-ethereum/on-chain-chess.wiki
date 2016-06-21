@@ -25,7 +25,7 @@ All transactions create events if they pass successfully.
   ->    GameEnded({gameId: ..., winner: 0})
 - surrender()  unilateral declaration of losing the game
   ->    GameEnded({gameId: ..., winner: winnerAddress})
-- withdraw()   if sender is allowed to (winner or game not started), withdraw the pot's Ether balance    
+- withdraw()   if sender is allowed to (game won/drawn/not started), withdraw the pot's Ether balance that they are entitled to    
 - getWinner()
 ...
 ```
