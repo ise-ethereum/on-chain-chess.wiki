@@ -8,7 +8,7 @@ For this purpose, we consider __two-player, turn-based__ games.
                                  |
               GameLogic  >  ChessLogic
 
-## Main contract: `Game`
+## Main contract: `TurnBasedGame`
 
 The main contract that players interact with allows to create and join games, keeps track of state and handles winning/losing.
 
