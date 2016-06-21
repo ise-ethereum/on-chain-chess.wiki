@@ -2,7 +2,7 @@ In this article, we are going to present a usable abstraction of games on the Et
 
 For this purpose, we consider __two-player, turn-based__ games.
 
-## Main contract: `Chess is Game`
+## Main contract: `Game`
 
 The main contract that players interact with allows to create and join games, keeps track of state and handles winning/losing.
 
@@ -37,6 +37,29 @@ Game rule libraries have to implement the `GameRule` interface.
 This library will know how to store the game's state and verify state changes (turns).
 
 A game library is where a game's state representation is stored and given meaning to. A player's turn is validated here and possibly rejected.
+
+## Tieing it together
+
+    contract Chess is Game {
+        struct Game {
+            address player1;
+            address player2;
+            string player1Alias;
+            string player2Alias;
+            address nextPlayer;
+            address winner;
+            GameLogic.Data state;
+       }
+       mapping (bytes32 => Game) public games;
+       
+       function turn(...) {
+           ChessLogic.move( ... );
+       }
+       function claimWin(...) {
+           ChessLogic.claimWin( ... );
+       }
+       ...
+    }
 
 ## Advantages
 
