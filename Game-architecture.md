@@ -45,6 +45,7 @@ A game library is where a game's state representation is stored and given meanin
 ## Tieing it together
 
     contract Chess is Game {
+        using ChessLogic for ChessLogic.State;
         struct Game {
             address player1;
             address player2;
@@ -57,11 +58,11 @@ A game library is where a game's state representation is stored and given meanin
        mapping (bytes32 => Game) public games;
        
        function turn(bytes32 gameId, uint[] turnParams) {
-           ChessLogic.move(games[gameId].state, turnParams);
+           games[gameId].state.move(turnParams);
            super.turn();
        }
        function claimWin(bytes32 gameId, address winningPlayer) {
-           ChessLogic.validateChessmate(games[gameId].state, winningPlayer);
+           games[gameId].state.validateChessmate(winningPlayer);
            super.claimWin();
        }
        ...
