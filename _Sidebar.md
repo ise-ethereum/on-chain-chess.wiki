@@ -6,6 +6,7 @@
 - [Contract thinking](Contract-thinking)
 - [Testnet setup](Ethereum-Testnet)
 - [Deployment](Deployment)
+- [Gas costs](https://github.com/ethereum/libethereum/blob/c867e8d5a1895f7387e11356ecf6321f717773b6/libevmcore/EVMSchedule.h)
 
 ### Games on the Blockchain
 - [Game architecture](Game-architecture)
