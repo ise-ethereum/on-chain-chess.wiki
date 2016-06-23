@@ -34,7 +34,7 @@ nohup geth --testnet --unlock 0 --password ~/testnetAccountPasswort --rpc --auto
 ```
 
 ## Links
-- http://master.ise.filesmania.de (not up yet)
+- http://master.ise.filesmania.de
 - http://develop.ise.filesmania.de
 - [The servers account](http://testnet.etherscan.io/address/0x78ab9626dff0dbd0b4a14eddad8f24d53c801a8a)
 - [Add ether to an account in the testnet](http://faucet.ma.cx:3000)
