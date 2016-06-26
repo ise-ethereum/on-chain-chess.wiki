@@ -72,14 +72,14 @@ The following flags are stored in the shadow field of the board (the right side)
 
 Flag                | Indices | Meaning | Example |
                  ---|      ---|      ---|      ---|  
-MOVE_COUNT          |  8 and 9|         |         |    
-WHITE_KING_POS      | 123     |         |         |
-BLACK_KING_POS      |   11    |         |         |
-CURRENT_PLAYER      |  56     |         |         |
-WHITE_LEFT_CASTLING |  78     |         |         |
-WHITE_RIGHT_CASTLING| 79      |         |         |
-BLACK_LEFT_CASTLING |  62     |         |         |
-BLACK_RIGHT_CASTLING|  63     |         |         |
+MOVE_COUNT          |  8 and 9| 8 = high 9 = low, if low is full -> 127  high gets increased by one. This allows us to store more than 127 in the move_count | 300 -> H=2 L=44 ( 2*128 +44 )         |    
+WHITE_KING_POS      | 123     | The index of the position of the king should only releveant for the contract        | ....        |
+BLACK_KING_POS      |   11    | The index of the position of the king should only releveant for the contract        | ....        |
+CURRENT_PLAYER      |  56     | color of the current player white = 1 black = -1         | ....      |
+WHITE_LEFT_CASTLING |  78     | Flag if the castling to the left is possible (not if legal!) -1 False 0 True | king or rook left move -> -1  |
+WHITE_RIGHT_CASTLING| 79      | Flag if the castling to the right is possible (not if legal!) -1 False 0 True| king or rook right move -> -1        |
+BLACK_LEFT_CASTLING |  62     | Flag if the castling to the left is possible (not if legal!) -1 False 0 True        | king or rook left move -> -1        |
+BLACK_RIGHT_CASTLING|  63     | Flag if the castling to the right is possible (not if legal!) -1 False 0 True | king or rook right move -> -1        |
 BLACK_EN_PASSANT    |  61     | index to which the en passant hit is possible for the next turn 0 if none| PB16->48 = 32|
 WHITE_EN_PASSANT    | 77      | index to which the en passant hit is possible for the next turn 0 if none| PW97->65 = 82|
 
