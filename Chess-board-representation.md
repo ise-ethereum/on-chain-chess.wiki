@@ -70,16 +70,16 @@ There is a good explanation about it at [FEN - mediocrechess](http://mediocreche
 
 The following flags are stored in the shadow field of the board (the right side). They can be found at these indices: 
 
-Flag | Indices | Meaning |
- ---|    ---|    ---|   
-MOVE_COUNT|     8 and 9|     |
-WHITE_KING_POS| 123    |     |
-BLACK_KING_POS|   11   |      |
-CURRENT_PLAYER|  56   |     |
-WHITE_LEFT_CASTLING|  78    |      |
-WHITE_RIGHT_CASTLING| 79    |     |
-BLACK_LEFT_CASTLING|  62    |      |
-BLACK_RIGHT_CASTLING|  63   |     |
-BLACK_EN_PASSANT|  61    |      |
-WHITE_EN_PASSANT| 77    |     |
+Flag                | Indices | Meaning | Example |
+                 ---|      ---|      ---|      ---|  
+MOVE_COUNT          |  8 and 9|         |         |    
+WHITE_KING_POS      | 123     |         |         |
+BLACK_KING_POS      |   11    |         |         |
+CURRENT_PLAYER      |  56     |         |         |
+WHITE_LEFT_CASTLING |  78     |         |         |
+WHITE_RIGHT_CASTLING| 79      |         |         |
+BLACK_LEFT_CASTLING |  62     |         |         |
+BLACK_RIGHT_CASTLING|  63     |         |         |
+BLACK_EN_PASSANT    |  61     | index to which the en passant hit is possible for the next turn 0 if none| PB16->48 = 32|
+WHITE_EN_PASSANT    | 77      | index to which the en passant hit is possible for the next turn 0 if none| PW97->65 = 82|
 
