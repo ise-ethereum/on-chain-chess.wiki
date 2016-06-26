@@ -82,6 +82,4 @@ BLACK_LEFT_CASTLING|  62    |      |
 BLACK_RIGHT_CASTLING|  63   |     |
 BLACK_EN_PASSANT|  61    |      |
 WHITE_EN_PASSANT| 77    |     |
-BLACK_CHECK_FLAG|  60    |      |
-WHITE_CHECK_FLAG| 76    |     |
 
