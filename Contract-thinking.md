@@ -13,3 +13,21 @@ This article aims to give some ideas for thoughts about how you can design your 
 ## Security
 
 - [Instead of sending funds, allow withdrawing them](https://blog.ethereum.org/2016/06/10/smart-contract-security/)
+
+## Patterns
+
+### Transactions that "prove" something
+
+one participant can prove an outcome one-sidedly. Depending on how complicated the proof is, might not be feasible on blockchain (e.g. checkmate).
+
+### Challenge-response
+
+one participant starts a challenge, other participant has to respond (e.g. "I have won" - "No you haven't because X"
+
+### State machine
+
+contract has a state
+
+### Reveal
+
+send hashes, reveal later

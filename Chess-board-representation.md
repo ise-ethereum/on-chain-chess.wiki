@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 In order to implement a chess game it is important to decide in what structure the board should be saved.
 This structure needs to address some requirements
@@ -7,7 +7,7 @@ This structure needs to address some requirements
 - moving figures based on their move pattern should be easy to do
 - the board should be saved memory efficient 
 
-# 0x88 board presentation
+## 0x88 board presentation
 
 The 0x88 board representation is described in : 
 http://web.archive.org/web/20070909095550/http://www.seanet.com/~brucemo/topics/0x88.htm
@@ -37,7 +37,7 @@ Moving from a Position inside of the board can easily be done by calculating the
 - Having this kind of board presentation allows us to easily see if a position(index) is inside the board -> 0x88 & index.
 - The move patterns of a figure are now symmetric inside the board, meaning that a switch of the direction sign let us move in the opposite direction
 
-# Figure representation
+## Figure representation
 The figures inside the board will be represented by the following table
 
  B_K | B_Q | B_R | B_B | B_N | B_P | empty | W_P | W_N | W_B | W_R | W_Q | W_K | 
@@ -62,24 +62,24 @@ figure_1/ figure_2  | Black | White | empty |
 
 - Taking the absolute value of the figure value allows us to calculate possible move direction independent of color. The only exception is the Pawn, where we need to switch the sign of the direction, based on the color
 
-# Forsyth-Edwards Notation (FEN)
+## Forsyth-Edwards Notation (FEN)
 
 There is a good explanation about it at [FEN - mediocrechess](http://mediocrechess.blogspot.de/2006/12/guide-fen-notation.html).
 
-# Flags
+## Flags
 
 The following flags are stored in the shadow field of the board (the right side). They can be found at these indices: 
 
 Flag                | Indices | Meaning | Example |
                  ---|      ---|      ---|      ---|  
 MOVE_COUNT          |  8 and 9| 8 = high 9 = low, if low is full -> 127  high gets increased by one. This allows us to store more than 127 in the move_count | 300 -> H=2 L=44 ( 2*128 +44 )         |    
-WHITE_KING_POS      | 123     | The index of the position of the king should only releveant for the contract        | ....        |
-BLACK_KING_POS      |   11    | The index of the position of the king should only releveant for the contract        | ....        |
-CURRENT_PLAYER      |  56     | color of the current player white = 1 black = -1         | ....      |
-WHITE_LEFT_CASTLING |  78     | Flag if the castling to the left is possible (not if legal!) -1 False 0 True | king or rook left move -> -1  |
-WHITE_RIGHT_CASTLING| 79      | Flag if the castling to the right is possible (not if legal!) -1 False 0 True| king or rook right move -> -1        |
-BLACK_LEFT_CASTLING |  62     | Flag if the castling to the left is possible (not if legal!) -1 False 0 True        | king or rook left move -> -1        |
-BLACK_RIGHT_CASTLING|  63     | Flag if the castling to the right is possible (not if legal!) -1 False 0 True | king or rook right move -> -1        |
-BLACK_EN_PASSANT    |  61     | index to which the en passant hit is possible for the next turn 0 if none| PB16->48 = 32|
-WHITE_EN_PASSANT    | 77      | index to which the en passant hit is possible for the next turn 0 if none| PW97->65 = 82|
+WHITE_KING_POS      | 123     | The index of the position of the king should only relevant for the contract        | ....        |
+BLACK_KING_POS      |   11    | The index of the position of the king should only relevant for the contract        | ....        |
+CURRENT_PLAYER      |  56     | color of the current player white = 1, black = -1         | ....      |
+WHITE_LEFT_CASTLING |  78     | Flag if the castling to the left is possible (not if legal!) -1 False, 0 True | king or rook left move -> -1  |
+WHITE_RIGHT_CASTLING| 79      | Flag if the castling to the right is possible (not if legal!) -1 False, 0 True| king or rook right move -> -1        |
+BLACK_LEFT_CASTLING |  62     | Flag if the castling to the left is possible (not if legal!) -1 False, 0 True        | king or rook left move -> -1        |
+BLACK_RIGHT_CASTLING|  63     | Flag if the castling to the right is possible (not if legal!) -1 False, 0 True | king or rook right move -> -1        |
+BLACK_EN_PASSANT    |  61     | index to which the en passant hit is possible for the next turn, 0 if none| PB16->48 = 32|
+WHITE_EN_PASSANT    | 77      | index to which the en passant hit is possible for the next turn, 0 if none| PW97->65 = 82|
 
