@@ -5,11 +5,11 @@ These are some topics you should familiarize yourself with:
 - Peer to peer
 - Blockchain
 - Proof of work
-- Public key crypto
+- Public key cryptography
 - Hashing
 - EVM
 - Smart contracts
 
-[Article about Core technologies](https://dappsforbeginners.wordpress.com/tutorials/introduction-to-development-on-ethereum/)
+Check out this [article about Ethereum core technologies](https://dappsforbeginners.wordpress.com/tutorials/introduction-to-development-on-ethereum/).
 
-We will really get started developing in the [next section](Development environment).
+We will really get started developing in the [next section](Development-environment).
