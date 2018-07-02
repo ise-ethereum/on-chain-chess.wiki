@@ -16,7 +16,7 @@
 - [Chess solidity methods](Chess-solidity-methods)
 - [Chess board representation](Chess-board-representation)
 - [Chess library](Chess-library)
-- [Chess turn logic](Chess turn logic)
+- [Chess turn logic](Chess-turn-logic)
 
 ### Misc
 
